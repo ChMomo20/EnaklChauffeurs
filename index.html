@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ar-MA" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سوق مع Enakl</title>
+<meta name="description" content="Enakl كتقلب على شوفورات عندهم البيرمي D. ربح حتى لـ 5 500 درهم فالشهر، والميني بيس علينا.">
+<meta name="theme-color" content="#550262">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap">
+<!-- PIXEL META : coller ici le code du pixel avant de lancer la pub -->
+<style>
+:root{--violet:#550262;--nuit:#3B0145;--orange:#FF5E00;--creme:#FBF5EF;--blanc:#fff}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--violet);color:var(--blanc);font:500 18px/1.7 Cairo,"Noto Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%}
+img{height:auto}
+.large{width:min(1180px,100% - 40px);margin-inline:auto}
+bdi{white-space:nowrap}
+h1,h2,h3{font-weight:900;line-height:1.3;text-wrap:balance}
+h2{font-size:clamp(30px,4.6vw,50px)}
+
+/* Le bouton : toujours le même partout */
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:66px;padding:10px 34px;border-radius:99px;background:var(--orange);color:#fff;font-weight:800;font-size:22px;line-height:1.3;text-decoration:none;box-shadow:0 14px 30px -10px rgba(20,0,25,.6);transition:transform .2s,background .2s}
+.cta:hover{transform:translateY(-3px);background:#FF6E1A}
+.cta:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.cta svg{width:24px;flex:none}
+
+/* Hero */
+.hero{position:relative;overflow:hidden}
+.hero header{padding-top:24px}
+.hero header img{width:142px}
+.hero header,.scene{position:relative}
+.scene{display:grid;grid-template-columns:1.08fr .92fr;align-items:end;gap:24px}
+.mots{align-self:center;padding-block:34px 70px}
+h1 span{display:block;font-size:clamp(25px,3vw,38px);font-weight:800}
+h1 strong{display:block;font-weight:900;font-size:clamp(76px,11.4vw,148px);line-height:1.08;white-space:nowrap}
+h1 strong small{font-size:.32em;font-weight:900}
+.fixe{font-size:24px;font-weight:700;margin:12px 0 30px}
+.photo{position:relative;height:min(640px,54vw);display:flex;justify-content:center;align-items:flex-end}
+.photo::before{content:"";position:absolute;bottom:0;left:50%;width:min(100%,540px);height:66%;transform:translateX(-50%);background:var(--orange);border-radius:999px 999px 0 0}
+.forme{position:absolute;width:min(1500px,150vw);bottom:-6%;left:-16vw;pointer-events:none}
+.photo .homme{position:relative;height:100%;width:auto;max-width:none}
+.puce{position:absolute;background:#fff;color:var(--violet);border-radius:18px;padding:10px 20px;font-weight:800;font-size:19px;line-height:1.45;box-shadow:0 18px 36px -14px rgba(20,0,25,.65)}
+.p1{top:28%;right:0;transform:rotate(3deg)}
+.p2{bottom:13%;left:-2%;transform:rotate(-3deg)}
+
+/* L'essentiel */
+.essentiel{background:var(--creme);color:var(--violet);padding-block:clamp(56px,7vw,96px)}
+.cases{display:grid;grid-template-columns:1.25fr 1fr;gap:20px}
+.case{border-radius:32px;padding:clamp(26px,3.4vw,44px)}
+.donne{background:var(--orange);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:26px;overflow:hidden}
+.donne p{font-size:22px;font-weight:700;line-height:1.55;margin-top:10px}
+.donne{padding:0}
+.donne>div{padding:clamp(26px,3.4vw,44px) clamp(26px,3.4vw,44px) 0}
+.donne img{width:100%;flex:1;aspect-ratio:16/9;object-fit:cover;object-position:60% 50%}
+.cherche{background:var(--violet);color:#fff;display:flex;flex-direction:column}
+.cherche h2{font-size:clamp(30px,3.6vw,42px)}
+.cherche ul{list-style:none;padding:0;margin-top:16px;flex:1;display:flex;flex-direction:column}
+.cherche li{flex:1;display:flex;gap:16px;align-items:center;padding:15px 0;font-size:21px;font-weight:700;line-height:1.45}
+.cherche li+li{border-top:1px solid rgba(255,255,255,.2)}
+.cherche li svg{width:36px;flex:none}
+
+/* Vidéo */
+.video{background:var(--creme);color:var(--violet);padding-bottom:clamp(60px,8vw,110px);text-align:center}
+.cadre{position:relative;max-width:960px;margin:28px auto 36px;border-radius:28px;overflow:hidden;background:var(--violet);aspect-ratio:16/9;box-shadow:0 34px 60px -30px rgba(85,2,98,.75)}
+.cadre video{width:100%;height:100%}
+.lire{position:absolute;inset:0;width:100%;border:0;background:rgba(59,1,69,.28);cursor:pointer;display:grid;place-items:center}
+.lire i{display:grid;place-items:center;width:clamp(76px,10vw,108px);aspect-ratio:1;border-radius:50%;background:var(--orange);box-shadow:0 0 0 12px rgba(255,255,255,.25);transition:transform .2s}
+.lire:hover i{transform:scale(1.07)}
+.lire:focus-visible{outline:5px solid var(--orange);outline-offset:-8px}
+.lire svg{width:42%;margin-left:8%}
+
+/* Formulaire */
+.form{padding-block:clamp(56px,7vw,90px) 40px;text-align:center}
+.form h2+p{font-size:20px;margin-top:6px}
+.boite{margin:28px auto 0;max-width:960px;height:min(680px,86svh);border-radius:28px;overflow:hidden;background:var(--nuit);border:2px solid rgba(255,255,255,.22)}
+.boite iframe{display:block;width:100%;height:100%;border:0}
+.secours{margin-top:16px;font-size:16px}
+.secours a{color:#fff;font-weight:700;text-underline-offset:5px}
+footer{padding-block:26px 40px;border-top:1px solid rgba(255,255,255,.2);display:flex;gap:26px;align-items:center;justify-content:center}
+footer img{width:112px;flex:none}
+
+/* Bouton collé en bas du téléphone */
+.colle{display:none}
+
+@media(max-width:820px){
+ .hero header{padding-top:18px;text-align:center}
+ .hero header img{width:124px;margin-inline:auto}
+ .scene{grid-template-columns:minmax(0,1fr);gap:0}
+ .mots{padding-block:18px 0;text-align:center}
+ h1 strong{font-size:clamp(84px,27vw,140px);line-height:1}
+ h1 strong small{display:block;font-size:.3em;line-height:1.4}
+ .fixe{font-size:20px;margin:6px 0 18px}
+ .mots .cta{width:100%;max-width:440px}
+ .photo{height:auto;margin-top:26px}
+ .photo .homme{height:auto;width:min(330px,80vw)}
+ .photo::before{width:min(350px,90vw)}
+ .forme{width:260vw;left:-90vw;bottom:0}
+ .puce{font-size:16px;padding:7px 15px;border-radius:15px}
+ .p1{right:0;top:40%}.p2{left:0;bottom:9%}
+ .cases{grid-template-columns:minmax(0,1fr)}
+ .donne p,.cherche li{font-size:19px}
+ .video .cta{width:100%;max-width:440px}
+ .boite{height:min(640px,82svh);border-radius:22px;margin-inline:-8px}
+ footer{flex-direction:column;text-align:center}
+ .colle{display:block;position:fixed;inset:auto 0 0;z-index:5;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:var(--nuit);transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+ .colle.vu{transform:none;visibility:visible}
+ .colle .cta{width:100%;min-height:58px;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<main>
+<section class="hero">
+  <svg class="forme" viewBox="-20 -20 1160 450" aria-hidden="true"><path fill="#6E1480" d="M-130 431V430C15 430 82 400 56 270C44 212 2 170 2 100C2 40 45 0 98 0C150 0 188 38 197 100C205 165 225 215 255 262C300 335 370 397 470 397C570 397 725 325 725 282C725 255 675 234 622 234C535 234 465 290 432 340C424 356 412 360 395 352C350 330 305 285 297 250C293 238 296 228 305 215C380 110 490 50 630 50C800 50 930 150 930 280C930 375 985 430 1110 430V431Z"/></svg>
+  <header class="large"><img src="media/logo-blanc.webp" alt="Enakl" width="600" height="146"></header>
+  <div class="large scene">
+    <div class="mots">
+      <h1><span>عندك البيرمي <bdi>D</bdi>، سوق مع <bdi>Enakl</bdi> وربح حتى لـ</span>
+      <strong><bdi>5 500</bdi> <small>درهم فالشهر</small></strong></h1>
+      <p class="fixe">التعويض على كل مهمة</p>
+      <a class="cta" id="cta-haut" href="#form">عمّر الفورميلير دابا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+    </div>
+    <div class="photo">
+      <img class="homme" src="media/captain.webp" alt="شوفور لابس كاسكيطة وبولو ديال Enakl" width="900" height="1140" fetchpriority="high">
+      <div class="puce p1">الميني بيس علينا</div>
+      <div class="puce p2">المازوط علينا</div>
+    </div>
+  </div>
+</section>
+
+<section class="essentiel">
+  <div class="large cases">
+    <div class="case donne">
+      <div><h2>نتا سوق، والباقي علينا</h2>
+      <p>الميني بيس، المازوط، التأمين والصيانة. ما كتخلص والو باش تشري الميني بيس.</p></div>
+      <img src="media/minibus-captain.jpg" alt="شوفور Enakl حدا الميني بيس" width="1400" height="788" loading="lazy">
+    </div>
+    <div class="case cherche">
+      <h2>شكون كنقلبو عليه</h2>
+      <ul id="criteres">
+        <li>عندو البيرمي <bdi>D</bdi></li>
+        <li>عندو <bdi>28</bdi> عام ولا كتر</li>
+        <li>كيسوق بالسلامة وكيحترم الوقت</li>
+        <li>مقاول ذاتي، وإلا مازال كنعاونوك تسجل</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="video">
+  <div class="large">
+    <h2>شوف الفيديو وفهم كلشي</h2>
+    <div class="cadre">
+      <video id="film" src="media/video.mp4" poster="media/affiche.jpg" preload="none" playsinline></video>
+      <button class="lire" id="lire" type="button" aria-label="شغّل الفيديو"><i><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6 3.8v16.4a1 1 0 0 0 1.5.9l13.6-8.2a1 1 0 0 0 0-1.8L7.500 2.900A1 1 0 0 0 6 3.800Z"/></svg></i></button>
+    </div>
+    <a class="cta" href="#form">عمّر الفورميلير دابا <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></a>
+  </div>
+</section>
+
+<section class="form" id="form">
+  <div class="large">
+    <h2>عمّر الفورميلير</h2>
+    <p>إلا كان البروفيل ديالك مناسب، غادي نتاصلو بيك.</p>
+    <div class="boite" id="boite"></div>
+    <p class="secours"><a id="direct" href="https://dwlqlotlglq.typeform.com/to/AeF5Y25F" target="_blank" rel="noopener">الفورميلير ما تحلش ليك، حلّو من هنا</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="large">
+  <img src="media/logo-blanc.webp" alt="Enakl" width="600" height="146" loading="lazy">
+</footer>
+
+<div class="colle" id="colle"><a class="cta" href="#form">عمّر الفورميلير دابا</a></div>
+
+<script>
+{
+  const $ = id => document.getElementById(id);
+
+  // Coches devant les critères
+  document.querySelectorAll('#criteres li').forEach(li => {
+    const texte = document.createElement('span');
+    texte.append(...li.childNodes);
+    li.innerHTML = '<svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#FF5E00"/><path d="m10.500 18.500 5 5 10-11" stroke="#fff" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    li.append(texte);
+  });
+
+  // Vidéo : un seul gros bouton, puis les commandes normales
+  $('lire').addEventListener('click', () => {
+    $('lire').remove();
+    $('film').controls = true;
+    $('film').play().catch(() => {});
+  });
+
+  // Typeform : la provenance (?source=facebook) est transmise au formulaire
+  const BASE = 'https://dwlqlotlglq.typeform.com/to/AeF5Y25F';
+  const source = new URLSearchParams(location.search).get('source');
+  const suite = source ? '#source=' + encodeURIComponent(source) : '';
+  $('direct').href = BASE + suite;
+  let charge = false;
+  const charger = () => {
+    if (charge) return;
+    charge = true;
+    const f = document.createElement('iframe');
+    f.src = BASE + '?typeform-embed=embed-widget' + suite;
+    f.title = 'Formulaire Enakl';
+    f.allow = 'fullscreen';
+    $('boite').append(f);
+  };
+  document.querySelectorAll('a[href="#form"]').forEach(a => a.addEventListener('click', charger));
+  const guetteForm = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) charger(); }, { rootMargin: '700px' });
+  guetteForm.observe($('boite'));
+
+  // Bouton collé : visible seulement quand aucun autre bouton ni le formulaire n'est à l'écran
+  const visibles = new Set();
+  const guetteBoutons = new IntersectionObserver(es => {
+    es.forEach(e => e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target));
+    $('colle').classList.toggle('vu', visibles.size === 0);
+  });
+  document.querySelectorAll('main .cta, #form, footer').forEach(el => guetteBoutons.observe(el));
+}
+</script>
+</body>
+</html>
